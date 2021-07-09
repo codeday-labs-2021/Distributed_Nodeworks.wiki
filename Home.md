@@ -26,13 +26,39 @@ The Orchestrator is the main communication point. It stores and executes the wor
 The Orchestrator also determines the execution order and populates the queue. Tasks that have similar runner requirements are grouped together as much as possible to reduce runner overhead.
 
 Resources (similar projects)
-* [PLynx](https://plynx.com/)
 * [Parsl](https://parsl-project.org/)
 * [funcx](https://funcx.org/)
 * [workflowhub](https://workflowhub.org/)
 * [Workflow-RO-Crate](https://about.workflowhub.eu/Workflow-RO-Crate/)
 * [common workflow language](https://github.com/common-workflow-language/common-workflow-language)
 * [snakemake](https://snakemake.readthedocs.io/en/stable/)
+
+### DAG solver
+
+A simple Directed acyclic graph (DAG) solver will need to be developed to figure out the order which the nodes should be executed in (based on the individual dependencies of each node).
+
+### Workflow files
+
+**Need a better name for these files. Ideas?**
+
+The files that describe the nodes and the connections are json files. They contain all the information required to load a workflow. There are two primary objects in the files: nodes and connections.
+
+Nodes look like this:
+
+```
+'type':        'Node', # type: Node or Connection
+'name':        <str>,
+'uniquename':  <str>,
+'pos':         [x position <float>,
+                y position <float>],
+'path':        self.path,
+'terminals':   {},
+'tunnel':      <bool>,
+'forcerun':    <bool>,
+'hidden':      <bool>,
+'customState': {},  # node specific information
+'layer':       <int>}
+```
 
 ### Queue
 
@@ -43,11 +69,11 @@ Resources
 
 ### Database
 
-The database will store the workflows, git history, log files, and job artifacts (although it is recognized that job artifacts could be large).
+The database will store the workflows, log files, and job artifacts (although it is recognized that job artifacts could be large).
 
 ### Proposed REST API
 
-A feature rich web UI is not anticipated for the Orchestrator. Instead, a comprehensive API will be used.
+A feature rich web UI is not anticipated for the Orchestrator. Instead, a comprehensive API will be used so that both a web app and Nodeworks desktop app can interact with the server.
 
 | call| action|
 | ------ | ------ |
@@ -90,9 +116,17 @@ The executor will actually handle running the job. Several executors will be ava
 
 ## React App (Front end)
 
-A web application using REACT will be created to provide an intuitive interface for visualizing, editing, and displaying workflows and the execution progress.
+A web application using REACT will be created to provide an intuitive interface for visualizing, editing, and displaying workflows and the execution progress. The application will need to:
+* allow users to signup/login
+* get a user specific token for API access to the flask server (for the Nodeworks desktop app)
+* See a list of workflows
+* open and visualize a workflow (stretch: edit the workflow)
+* Execute the workflow (submit to the flask server)
+* Visualize the execution progress
+* register Executors
 
 Resources
+* [PLynx](https://plynx.com/) - REACT app with workflow visualization
 * flask + react examples
   *  https://developer.okta.com/blog/2018/12/20/crud-app-with-python-flask-react
   * https://realpython.com/the-ultimate-flask-front-end/
