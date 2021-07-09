@@ -16,7 +16,6 @@ Deliverables:
 * React front end that displays and allows editing of the workflow.
 * React front end that displays estimated start time of execution or completion of the complete workflow based on historical execution data and user prescribed workflow requirements.
 
-
 # Specification
 
 ## Orchestrator (Backend)
@@ -46,18 +45,41 @@ The files that describe the nodes and the connections are json files. They conta
 Nodes look like this:
 
 ```
+{
 'type':        'Node', # type: Node or Connection
 'name':        <str>,
 'uniquename':  <str>,
 'pos':         [x position <float>,
                 y position <float>],
-'path':        self.path,
-'terminals':   {},
+'path':        [<str>,],  # path to the actual node; ['numpy', 'array']
+'terminals':   {},  # dict of terminals
 'tunnel':      <bool>,
 'forcerun':    <bool>,
 'hidden':      <bool>,
 'customState': {},  # node specific information
-'layer':       <int>}
+'layer':       <int>
+}
+```
+
+Connections look like this:
+
+```
+{
+"type": "Connection",  # type: Node or Connection
+"name": <str>,  
+"line": "cubic",  # line style: line/cubic
+"uniquename": <str>,
+"input": [  # input connection
+    <str>,  # node unique name
+    <str>   # terminal name
+],
+"output": [  # output connection
+    <str>,   # node unique name
+    <str>    # terminal name
+],
+"controlpoints": [], # list of control points to move the line
+"feedback": false
+}
 ```
 
 ### Queue
