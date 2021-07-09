@@ -19,7 +19,7 @@ Deliverables:
 
 # Specification
 
-## Orchestrator
+## Orchestrator (Backend)
 
 The Orchestrator is the main communication point. It stores and executes the workflow DAGs, allowing authenticated users to submit edits. Each change to the DAG is tracked using git, providing git hashes that are directly tied to workflow artifacts, enabling provenance of the workflow results.
 
@@ -71,3 +71,28 @@ A feature rich web UI is not anticipated for the Orchestrator. Instead, a compre
 | /api/v1/timers/start | start a new timer |
 | /api/v1/admin/cancel_all | cancel all workflows, clear all tasks from the queue |
 | /api/v1/admin/shutdown | cancel all workflows and shutdown |
+
+## Runners
+
+Runners are small programs that will handle communications with the Orchestrator and queue(s). Following a similar model as the [gitlab-runners](https://docs.gitlab.com/runner/#runner-execution-flow), runners will be registered with the Orchestrator. Once the runner is registered, it will periodically check the queue for new jobs. If a new job is present, the runner will start the executor.
+
+Runners will have a collection of tags describing the environment and the executor. These tags will be used to decide what jobs to execute with which runner.
+
+### Executors
+
+The executor will actually handle running the job. Several executors will be available to support different jobs:
+
+- **Shell** - execute a list of commands in a shell
+- **Docker** - start a selected docker container and execute a list of commands in that container
+- **Nodeworks** - create a nodeworks conda environment and execute the node in that environment. This could also be containerized
+- **Kubernetes**
+
+
+## React App (Front end)
+
+A web application using REACT will be created to provide an intuitive interface for visualizing, editing, and displaying workflows and the execution progress.
+
+Resources
+* flask + react examples
+  *  https://developer.okta.com/blog/2018/12/20/crud-app-with-python-flask-react
+  * https://realpython.com/the-ultimate-flask-front-end/
