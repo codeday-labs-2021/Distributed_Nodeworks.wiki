@@ -147,6 +147,11 @@ A web application using REACT will be created to provide an intuitive interface 
 * Visualize the execution progress
 * register Executors
 
+REACT node libraries
+* https://www.npmjs.com/package/react-node-graph
+* https://github.com/uber/react-digraph
+* https://reactflow.dev/
+
 Resources
 * [PLynx](https://plynx.com/) - REACT app with workflow visualization
 * flask + react examples
