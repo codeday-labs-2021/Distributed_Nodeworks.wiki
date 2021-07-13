@@ -161,14 +161,14 @@ REACT node libraries
 | widgets in nodes | | | |
 | usability | | | |
 | active | | | |
-| instillation | | | |
+| installation | | | |
 
 * _documentation_ - is the documentation comprehensive?
 * _examples_ - are there example use cases?
 * _widgets in nodes_ - can you place widgets in the nodes? such as a button, slider, spinbox?
 * _usability_ - how intuitive is the interface? Did you need to read/see directions?
 * _active_ - is the development active? When was the last commit?
-* _instillation_ - how easy is it to install? is there a large list of dependencies?
+* _installation_ - how easy is it to install? is there a large list of dependencies?
 
 Resources
 * [PLynx](https://plynx.com/) - REACT app with workflow visualization
