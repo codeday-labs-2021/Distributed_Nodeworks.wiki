@@ -148,9 +148,9 @@ A web application using REACT will be created to provide an intuitive interface 
 * register Executors
 
 REACT node libraries
-* https://www.npmjs.com/package/react-node-graph
-* https://github.com/uber/react-digraph
-* https://reactflow.dev/
+* [react-node-graph](https://www.npmjs.com/package/react-node-graph) (used by plynx)
+* [react-digraph](https://github.com/uber/react-digraph)
+* [reactflow](https://reactflow.dev/)
 
 Resources
 * [PLynx](https://plynx.com/) - REACT app with workflow visualization
