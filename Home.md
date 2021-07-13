@@ -152,6 +152,15 @@ REACT node libraries
 * [react-digraph](https://github.com/uber/react-digraph)
 * [reactflow](https://reactflow.dev/)
 
+| metric | react-node-graph| react-digraph | reactflow |
+| ------ | --------------- | ------------- | --------- |
+| license | | | |
+| cost | | | |
+| documentation | | | |
+| examples | | | |
+| widgets in nodes | | | |
+| usability | | | |
+
 Resources
 * [PLynx](https://plynx.com/) - REACT app with workflow visualization
 * flask + react examples
