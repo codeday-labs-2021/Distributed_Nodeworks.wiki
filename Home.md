@@ -170,6 +170,9 @@ REACT node libraries
 * _active_ - is the development active? When was the last commit?
 * _installation_ - how easy is it to install? is there a large list of dependencies?
 
+*Evaluation of the three libraries: https://imgur.com/pV81Qev
+
+
 Resources
 * [PLynx](https://plynx.com/) - REACT app with workflow visualization
 * flask + react examples
