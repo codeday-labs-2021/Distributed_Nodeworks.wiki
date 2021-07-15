@@ -171,7 +171,7 @@ REACT node libraries
 * _installation_ - how easy is it to install? is there a large list of dependencies?
 
 *Evaluation of the three libraries: https://imgur.com/pV81Qev
-
+![](https://i.imgur.com/pV81Qev.png)
 
 Resources
 * [PLynx](https://plynx.com/) - REACT app with workflow visualization
