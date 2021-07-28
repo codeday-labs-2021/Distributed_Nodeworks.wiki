@@ -147,10 +147,40 @@ A web application using REACT will be created to provide an intuitive interface 
 * Visualize the execution progress
 * register Executors
 
+# Mockup
+
+## Home page
+The home page should:
+* allow users to signup with the flask api (`/api/v1/register`)
+* allow users to login with the flask api (`'/api/v1/login')
+* show some nice graphics
+
+![](https://github.com/codeday-labs/Distributed_Nodeworks/blob/jmw/mock/mock/home.png)
+
+## List of workflows
+
+The list of workflows page should
+* show the list of available workflows from the flask api (`/api/v1/workflow/`)
+* allow users to create new workflows
+* allow the user to select one to open it
+* allow users to delete workflows (`/api/v1/workflow/delete/<file_id>`)
+
+![](https://github.com/codeday-labs/Distributed_Nodeworks/blob/jmw/mock/mock/workflow_list.png)
+
+## Workflow
+The workflow page should:
+* load the workflow from the flask api (`/api/v1/workflow/get/`)
+* show the workflow
+* allow users to drag/drop/delete nodes and edges (connections)
+* save the workflow back to the flask api (`/api/v1/workflow/publish`)
+
+![](https://github.com/codeday-labs/Distributed_Nodeworks/blob/jmw/mock/mock/workflow.png)
+
+
 REACT node libraries
 * [react-node-graph](https://www.npmjs.com/package/react-node-graph) (used by plynx)
 * [react-digraph](https://github.com/uber/react-digraph)
-* [reactflow](https://reactflow.dev/)
+* [reactflow](https://reactflow.dev/) <-- use this one
 
 | metric | react-node-graph| react-digraph | reactflow |
 | ------ | --------------- | ------------- | --------- |
