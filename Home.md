@@ -147,9 +147,7 @@ A web application using REACT will be created to provide an intuitive interface 
 * Visualize the execution progress
 * register Executors
 
-# Mockup
-
-## Home page
+### Home page
 The home page should:
 * allow users to signup with the flask api (`/api/v1/register`)
 * allow users to login with the flask api (`'/api/v1/login')
@@ -157,7 +155,7 @@ The home page should:
 
 ![](https://github.com/codeday-labs/Distributed_Nodeworks/blob/jmw/mock/mock/home.png)
 
-## List of workflows
+### List of workflows
 
 The list of workflows page should
 * show the list of available workflows from the flask api (`/api/v1/workflow/`)
@@ -167,7 +165,7 @@ The list of workflows page should
 
 ![](https://github.com/codeday-labs/Distributed_Nodeworks/blob/jmw/mock/mock/workflow_list.png)
 
-## Workflow
+### Workflow
 The workflow page should:
 * load the workflow from the flask api (`/api/v1/workflow/get/`)
 * show the workflow
