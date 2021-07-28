@@ -135,6 +135,10 @@ The executor will actually handle running the job. Several executors will be ava
 - **Nodeworks** - create a nodeworks conda environment and execute the node in that environment. This could also be containerized
 - **Kubernetes**
 
+Gitlab seems to have a nice model of this (deploys well in production environments) that we can use for inspiration:
+
+![](https://github.com/codeday-labs/Distributed_Nodeworks/blob/jmw/mock/mock/gitlab-ci.png?raw=true)
+
 
 ## React App (Front end)
 
